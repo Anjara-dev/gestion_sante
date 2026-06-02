@@ -1,0 +1,14 @@
+[
+  {
+    "patient": {
+      "id": "patient-001",
+      "name": [{ "given": ["Alice"], "family": "Dubois" }]
+    }
+  },
+  {
+    "patient": {
+      "id": "patient-002",
+      "name": [{ "given": ["Mohamed"], "family": "Rabe" }]
+    }
+  }
+]

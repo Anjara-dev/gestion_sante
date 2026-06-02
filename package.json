@@ -1,0 +1,25 @@
+{
+  "name": "sante",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SmartHealth monorepo",
+  "main": "index.js",
+  "scripts": {
+    "install": "pnpm install",
+    "bootstrap": "pnpm install",
+    "start:ingestion": "pnpm --filter ingestion-service -- run start:dev",
+    "start:dashboard": "pnpm --filter dashboard-ui -- run dev",
+    "start:patients": "pnpm --filter patients-mfe -- run dev",
+    "start:worker": "pnpm --filter orchestrator-worker -- run dev",
+    "start:analytics": "cd apps/analysis-engine && python main.py"
+  },
+  "workspaces": [
+    "apps/*",
+    "shared",
+    "scripts"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.4"
+}
